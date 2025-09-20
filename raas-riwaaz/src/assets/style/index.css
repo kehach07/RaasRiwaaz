@@ -1,0 +1,7 @@
+@import "tailwindcss";
+a {
+    color: rgb(36 41 48) !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: x-large !important; 
+}
